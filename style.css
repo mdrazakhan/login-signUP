@@ -1,0 +1,104 @@
+*{
+
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+.container{
+    height: 100vh;
+    width: 100%;
+    background-color: lavender;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.form-box{
+    width: 50%;
+    max-width: 400px;
+    background-color: #ffff;
+    border-radius: 10px;
+    padding: 20px 28px;
+    margin-inline: 20px;
+}
+
+.form-box header h1{
+    text-align: center;
+    color: blue;
+}
+
+.form-box form{
+    margin-block: 30px;
+}
+
+input{
+    width: 100%;
+    padding: 18px 16px;
+
+    border: none;
+    outline: none;
+    border-radius: 4px;
+    background: #a3a3a333;
+    font-size: 16px;
+    margin: 12px 0;
+}
+
+input[type ="text"]{
+    display: none;
+}
+
+a{
+    text-decoration: none;
+    color: #767676;
+    font-size: 14px;
+}
+
+input[type= "button"]{
+    margin-block: 24px;
+    background: blue;
+    color: rgb(230, 230, 236);
+    font-weight: 700;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: .4s;
+}
+
+input[type= "button"]:hover{
+  background: rgb(149, 214, 80);
+}
+
+.links{
+    display: flex;
+    justify-content: center;
+
+    a img{
+        max-height: 45px;
+    
+    }
+}
+
+
+.signup{
+    text-align: center;
+}
+
+.signup a{
+ font-size: 15px;
+ font-weight: 700;
+ color: blue;
+}
+
+.signup a:hover{
+    color: rgb(117, 117, 245);
+    font-size: 15px;
+}
+ /* css to achieve responsiveness */
+ @media screen and (max-width:700px) {
+    .form-box{
+        width:100% ;
+    }
+ }
+
